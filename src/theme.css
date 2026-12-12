@@ -25,17 +25,17 @@
 
 :root {
   color-scheme: light dark;
-  --bg: #f4f6ef;
-  --surface: #ffffff;
-  --surface-2: #eef3e6;
-  --text: #17251b;
-  --dim: #5c6b5e;
-  --border: #dde5d8;
-  --accent: #1d5c3a;
-  --accent-hover: #174a2f;
+  --bg: #f5f2e8;
+  --surface: #fffdf7;
+  --surface-2: #e9edda;
+  --text: #16241a;
+  --dim: #5a675c;
+  --border: #d9dcc8;
+  --accent: #175c36;
+  --accent-hover: #11482a;
   --on-accent: #ffffff;
-  --gold: #e8a020;
-  --clay: #c1502e;
+  --gold: #e9a319;
+  --clay: #bf4b28;
   --radius: 16px;
   --space-surface: var(--surface);
   --space-surface-alt: var(--surface-2);
@@ -46,24 +46,53 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --bg: #101711;
-    --surface: #1a241c;
-    --surface-2: #222e24;
-    --text: #edf3ea;
-    --dim: #a7b8a8;
-    --border: #2e3d30;
-    --accent: #3d9e66;
-    --accent-hover: #4cb377;
-    --on-accent: #08130c;
+    --bg: #0e1711;
+    --surface: #18231b;
+    --surface-2: #223025;
+    --text: #eef4ea;
+    --dim: #a9baa9;
+    --border: #2d3d30;
+    --accent: #43a86d;
+    --accent-hover: #55bc7e;
+    --on-accent: #07130c;
     --gold: #f0b23e;
     --clay: #e07a54;
   }
 }
 
+/* Motif lapak pasar: garis tenda dan titik halus, dipakai hemat sebagai aksen. */
+.stall-stripes {
+  background: repeating-linear-gradient(
+    90deg,
+    var(--gold) 0 28px,
+    #fff7df 28px 56px
+  );
+}
+.dot-pattern {
+  background-image: radial-gradient(color-mix(in srgb, var(--accent) 24%, transparent) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+.dot-pattern-dark {
+  background-image: radial-gradient(rgb(60 42 20 / 0.16) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+.dot-pattern-light {
+  background-image: radial-gradient(rgb(255 255 255 / 0.18) 1.5px, transparent 1.5px);
+  background-size: 18px 18px;
+}
+
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
   body {
     font-family: var(--font-sans);
     font-variant-numeric: tabular-nums;
+    text-rendering: optimizeLegibility;
+  }
+  ::selection {
+    background: var(--gold);
+    color: #332203;
   }
   button, [role="button"], select, summary, input:not([type="checkbox"], [type="radio"]) {
     min-height: 2.5rem;
