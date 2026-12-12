@@ -1,0 +1,1 @@
+Ilustrasi hero lapak pasar (media-generation-hero-pasar-0-5b46a6b4-e80f-47a0-b3b1-4c542c7946ca.webp) adalah file biner dan belum ikut ter-push lewat jalur ini. Tambahkan file gambarnya ke folder ini agar import di client/src/App.tsx terpenuhi.
