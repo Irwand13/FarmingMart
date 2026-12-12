@@ -36,3 +36,13 @@ drizzle/                migrasi database
 ## Berikutnya
 
 Etalase produk sungguhan, keranjang & checkout, form jual/pasang produk petani, daftar pesanan berstatus, laporan penjualan. Pembayaran dicatat manual dulu, belum payment gateway.
+
+## Deploy
+
+Proyek ini aplikasi Vite + React mandiri. Di platform deploy (mis. skalo.id / Vercel / Netlify):
+
+- Install command: `npm install`
+- Build command: `npm run build`
+- Output directory: `dist`
+
+Form gabung versi landing page menyimpan minat di `localStorage` browser; backend menyusul.

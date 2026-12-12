@@ -1,10 +1,2 @@
-node_modules/
-app.db
-audits/
-.harness/
-.space-build/
-client/dist/
-server/dist/
-*.log
-.env
-.env.*
+node_modules
+dist
